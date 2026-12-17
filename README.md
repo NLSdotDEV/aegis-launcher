@@ -1,26 +1,26 @@
 # @nlsdotdev-aegis/launcher
 
-CLI launcher for scaffolding a new Aegis TypeScript API project.
+CLI launcher for scaffolding new Aegis TypeScript API projects.
 
-## Usage
+## Installation & Usage
 
-Run directly with `npx`:
-
-```bash
-npx @nlsdotdev-aegis/launcher my-app
-```
-
-Or install globally:
+Install globally via npm:
 
 ```bash
 npm install -g @nlsdotdev-aegis/launcher
-aegis-new my-app
+aegis new my-app
+```
+
+Or run directly without installing globally using `npx`:
+
+```bash
+npx @nlsdotdev-aegis/launcher new my-app
 ```
 
 Skip automatic dependency installation with `--no-install`:
 
 ```bash
-npx @nlsdotdev-aegis/launcher my-app --no-install
+aegis new my-app --no-install
 ```
 
 ## Generated Project Structure
