@@ -1,21 +1,46 @@
 {
-  "name": "cli",
+  "name": "@nlsdotdev-aegis/launcher",
   "version": "0.1.0",
-  "private": true,
+  "description": "",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public"
+  },
   "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "bin": {
+    "aegis-launcher": "dist/index.js",
+    "aegis-new": "dist/index.js"
+  },
+  "files": [
+    "dist",
+    "bin"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "build": "tsc -p tsconfig.json",
     "start": "node dist/index.js",
     "lint": "eslint .",
-    "format": "prettier --write ."
+    "format": "prettier --write .",
+    "prepublishOnly": "npm run build"
   },
   "devDependencies": {
-    "typescript": "^5.7.0",
-    "eslint": "^9.39.1",
     "@eslint/js": "^9.39.1",
-    "typescript-eslint": "^8.48.0",
-    "globals": "^17.0.0",
+    "@types/node": "^26.6.12",
+    "eslint": "^9.39.1",
     "eslint-config-prettier": "^10.1.8",
-    "prettier": "^3.7.3"
+    "globals": "^17.0.0",
+    "prettier": "^3.7.3",
+    "typescript": "^5.7.0",
+    "typescript-eslint": "^8.48.0"
   }
 }

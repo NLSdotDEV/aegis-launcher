@@ -1,40 +1,58 @@
-# cli
+# @nlsdotdev-aegis/launcher
 
-TypeScript project generated with [launchts](https://github.com/Jszigeti/launchts).
+CLI launcher for scaffolding a new Aegis TypeScript API project.
 
-## Getting Started
-### Development
+## Usage
+
+Run directly with `npx`:
 
 ```bash
-npm run build   # build
-npm run lint    # lint
-npm run format  # format
+npx @nlsdotdev-aegis/launcher my-app
 ```
-### Project Structure
+
+Or install globally:
+
+```bash
+npm install -g @nlsdotdev-aegis/launcher
+aegis-new my-app
+```
+
+Skip automatic dependency installation with `--no-install`:
+
+```bash
+npx @nlsdotdev-aegis/launcher my-app --no-install
+```
+
+## Generated Project Structure
 
 ```
-cli/
-├── src/
-│   └── index.ts       # Entry point
-├── dist/              # Compiled output (generated)
-├── tsconfig.json      # TypeScript configuration
-├── package.json       # Project dependencies and scripts
-├── eslint.config.js   # ESLint configuration (flat config)
-├── .prettierrc        # Prettier configuration
-└── ...
+my-app/
+├── app/
+│   ├── src/
+│   │   └── index.ts      # Fastify entry point
+│   ├── routes/
+│   │   └── api.ts        # API routes
+│   └── vendor/           # Custom/vendor modules
+├── .env.example
+├── .gitignore
+├── package.json
+└── tsconfig.json
 ```
-## Technology Stack
 
-- **TypeScript** - Type-safe JavaScript with ESNext target
-- **Node.js** - Runtime environment with ESM modules
-- **ESLint** - Code quality and consistency with TypeScript support
-- **Prettier** - Code formatting
+## Included Template Dependencies
 
-## Scripts
+- **Fastify 5** (`fastify`, `@fastify/cors`, `@fastify/jwt`, `@fastify/rate-limit`, `@fastify/type-provider-typebox`, `typebox`)
+- **Data & Messaging** (`ioredis`, `amqplib`)
+- **Auth & Utilities** (`argon2`, `dotenv`, `node-cron`)
+- **TypeScript** (`typescript`, `tsx`, `@types/node`, `@types/amqplib`)
 
-- `npm run build` - Compiles TypeScript files to JavaScript in the `dist/` directory
-- `npm run lint` - Checks code quality with ESLint
-- `npm run format` - Formats all files with Prettier
+## Development
+
+```bash
+npm run build   # Compile TypeScript to dist/
+npm run lint    # Check code quality with ESLint
+npm run format  # Format files with Prettier
+```
 
 ## License
 
