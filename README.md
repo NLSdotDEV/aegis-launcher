@@ -41,6 +41,7 @@ my-app/
 
 ## Included Template Dependencies
 
+- **Aegis Core** (`@nlsdotdev-aegis/core`)
 - **Fastify 5** (`fastify`, `@fastify/cors`, `@fastify/jwt`, `@fastify/rate-limit`, `@fastify/type-provider-typebox`, `typebox`)
 - **Data & Messaging** (`ioredis`, `amqplib`)
 - **Auth & Utilities** (`argon2`, `dotenv`, `node-cron`)
